@@ -15,7 +15,7 @@ and fault detection system for industrial electric motors.
 ## Hardware Components
 
 | Component | Specification | ESP32 Pin |
-|-----------|---------------|-----------|
+| ----------- | --------------- | ----------- |
 | Microcontroller | ESP32 DevKit V1 | - |
 | Temperature Sensor | NTC 10K B3950 | GPIO34 |
 | Fixed Resistor | 10 kOhm | Voltage Divider |
@@ -63,3 +63,27 @@ and fault detection system for industrial electric motors.
 ## Author
 
 Sahan Kaushalya
+
+## Circuit Diagram
+
+The following circuit illustrates the hardware architecture
+of the Industrial Electric Motor Monitoring System.
+
+![Motor Monitoring Circuit](hardware/diagrams/MotorWiring.png)
+
+### Circuit Diagram Downloads
+
+- [High Resolution PNG](hardware/diagrams/MotorWiring.png)
+- [Editable SVG Diagram](hardware/schematics/MotorWiring.svg)
+- [Download PDF](docs/MotorWiring.pdf)
+
+## Hardware Pin Configuration
+
+| Component | ESP32 Pin |
+| ----------- | ----------- |
+| NTC Temperature Sensor | GPIO34 |
+| SW-420 Vibration Sensor | GPIO19 |
+| LCD SDA | GPIO21 |
+| LCD SCL | GPIO22 |
+| INA219 SDA (Planned) | GPIO32 |
+| INA219 SCL (Planned) | GPIO33 |
