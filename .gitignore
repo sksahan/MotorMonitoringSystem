@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials
+.env
+secrets.h
+credentials.h
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Arduino build files
+build/
+*.bin
+*.elf
+*.hex
+
+# PlatformIO
+.pio/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
